@@ -325,29 +325,97 @@ body {
     vertical-align: middle;
 }
 
-@media (max-width: 768px) { /*Estructura de if*/
+@media (max-width: 768px) { /* Estructura de if para pantallas de móvil y tablet */
     .contenedor-principal {
         padding: 20px 15px 40px 15px;
     }
 
-    .intro-eclipses {
-        padding: 22px;
+    .separador {
+        width: 92%;
+        margin: 2rem auto;
     }
 
-    .intro-eclipses h2 {
+    .titulo-seccion {
+        font-size: 1.55rem;
+        margin-bottom: 1.5rem;
+        letter-spacing: 1px;
+    }
+
+    .subtitulo-galeria {
+        font-size: 1.25rem;
+        margin: 1.75rem 0 1rem 0;
+    }
+
+    /* Galería en 1 columna y sin alturas fijas que deformen las fotos verticales */
+    .galeria-grid {
+        grid-template-columns: 1fr;
+        gap: 1.25rem;
+    }
+
+    .tarjeta-foto {
+        padding: 0.75rem;
+    }
+
+    .tarjeta-foto:hover {
+        transform: scale(1.02);
+    }
+
+    .tarjeta-vertical img {
+        height: auto;
+    }
+
+    /* Vídeos apilados en 1 columna */
+    .rejilla-videos {
+        grid-template-columns: 1fr;
+        gap: 1.25rem;
+    }
+
+    .tarjeta-video {
+        padding: 1rem;
+    }
+
+    .tarjeta-video:hover {
+        transform: scale(1.02);
+    }
+
+    /* Bloque de Audio Apolo 11 apilado en vertical */
+    .tarjeta-audio {
+        padding: 1.35rem;
+        gap: 1.25rem;
+    }
+
+    .audio-descripcion,
+    .audio-control {
+        flex: 1 1 100%;
+        min-width: 0;
+    }
+
+    .titulo-audio {
+        font-size: 1.2rem;
+    }
+
+    .audio-descripcion p {
+        text-align: left;
+        font-size: 0.95rem;
+    }
+
+    /* Formulario adaptado a pantalla táctil */
+    .tarjeta-formulario {
+        padding: 1.5rem 1.25rem;
+    }
+
+    .titulo-formulario {
         font-size: 1.45rem;
     }
 
-    .card-herramienta {
-        padding: 20px;
+    .subtitulo-formulario {
+        font-size: 0.95rem;
+        margin-bottom: 1.5rem;
     }
 
-    details summary h3 {
-        font-size: 1.15rem;
-    }
-
-    /* Fuerza a que Solares y Lunares ocupen el 100% del ancho y se apilen en vertical */
-    .columna-eclipses {
-        flex: 1 1 100%;
+    .boton-enviar {
+        width: 100%;
+        padding: 0.85rem;
+        font-size: 1rem;
     }
 }

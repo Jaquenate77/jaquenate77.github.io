@@ -324,29 +324,93 @@ body {
     vertical-align: middle;
 }
 
-@media (max-width: 768px) { /*Estructura de if*/
+@media (max-width: 768px) { /* Estructura de if para pantallas de móvil y tablet */
     .contenedor-principal {
         padding: 20px 15px 40px 15px;
     }
 
-    .intro-eclipses {
-        padding: 22px;
+    .separador {
+        width: 92%;
+        margin: 2rem auto;
     }
 
-    .intro-eclipses h2 {
-        font-size: 1.45rem;
+    /* Contador */
+    .seccion-contador {
+        padding: 1.5rem 0.75rem;
     }
 
-    .card-herramienta {
-        padding: 20px;
+    .titulo-contador {
+        font-size: 1.25rem;
     }
 
-    details summary h3 {
-        font-size: 1.15rem;
+    .caja-iframe iframe {
+        max-width: 100%;
     }
 
-    /* Fuerza a que Solares y Lunares ocupen el 100% del ancho y se apilen en vertical */
-    .columna-eclipses {
+    /* Títulos de sección */
+    .titulo-seccion {
+        font-size: 1.55rem;
+        margin-bottom: 1.75rem;
+        letter-spacing: 1px;
+    }
+
+    /* Tarjetas de Introducción, Solares y Lunares */
+    .tarjeta-contenido {
+        padding: 1.35rem;
+        gap: 1.5rem;
+        margin-bottom: 1.75rem;
+    }
+
+    /* Fuerza a que el texto y la imagen ocupen el 100% del ancho y se apilen en vertical */
+    .columna-texto,
+    .columna-imagen {
         flex: 1 1 100%;
+        min-width: 0;
+    }
+
+    .apartado {
+        font-size: 1.4rem;
+    }
+
+    .subapartado {
+        font-size: 1.08rem;
+    }
+
+    .texto-destacado {
+        font-size: 1rem;
+        padding: 0.85rem 0.85rem 0.85rem 1rem;
+    }
+
+    /* Sección Anatomía de la Totalidad (1 columna en móvil) */
+    .intro-totalidad {
+        margin: -0.75rem auto 1.75rem auto;
+        font-size: 0.98rem;
+    }
+
+    .rejilla-totalidad {
+        grid-template-columns: 1fr;
+        gap: 1.25rem;
+    }
+
+    .tarjeta-fase {
+        padding: 1.35rem;
+    }
+
+    .titulo-fase {
+        font-size: 1.18rem;
+    }
+
+    /* Sección Recomendaciones (1 columna en móvil) */
+    .rejilla-recomendaciones {
+        grid-template-columns: 1fr;
+        gap: 1.25rem;
+    }
+
+    .tarjeta-recomendacion {
+        padding: 1.35rem;
+    }
+
+    .apartado-centrado {
+        font-size: 1.35rem;
     }
 }
